@@ -15,7 +15,7 @@ import os
 ENTRY = (
     "CAUTION: You searched 'is this normal' 19 times before breakfast, "
     "and this device has concluded that asking a search bar for medical "
-    "advice counts as a checkup now."
+    "advice counts as a checkup now, so it billed you for the visit."
 )
 
 OUTPUT_PATH = "/output/entry.txt"

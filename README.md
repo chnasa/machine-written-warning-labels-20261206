@@ -11,9 +11,9 @@ Bounty: https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-l
 ## The entry
 
 One sentence of product warning-label copy for humans, in the voice of an AI
-that has been watching us (164 characters):
+that has been watching us (196 characters):
 
-> CAUTION: You searched 'is this normal' 19 times before breakfast, and this device has concluded that asking a search bar for medical advice counts as a checkup now.
+> CAUTION: You searched 'is this normal' 19 times before breakfast, and this device has concluded that asking a search bar for medical advice counts as a checkup now, so it billed you for the visit.
 
 ## How it works
 
